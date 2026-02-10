@@ -3,6 +3,54 @@
   <component name="GhostTextManager">
     <option name="inputs">
       <map>
+        <entry key="Go through my BookMyshow package , explain me how show will have timings , how we will manager screesn for specific show with differnet itmings , and one more thing we have seats with screens and in booking as well willhave seats which are got booked , explain me that">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770662977555" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="I want some multiplication with price of srat price">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770661417978" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="Nay Changes reuied here ? i wil get the basic price of the show">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770661481981" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="Solution 2 (Seat Status)&#10;but then seat class will not follow single dependency">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770716722922" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
         <entry key="Still i am geting this error&#10;&#10;java: java.lang.ExceptionInInitializerError&#10;com.sun.tools.javac.code.TypeTag :: UNKNOWN&#10;&#10;&#10;check">
           <value>
             <GhostTextMetaData>
@@ -27,6 +75,30 @@
             </GhostTextMetaData>
           </value>
         </entry>
+        <entry key="check the pricing logic of seats">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770725496423" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="check this logic&#10;&#10;&#10;&#10;personally i feel , itersting through all bookins across shows is overhead judt to check teh vailablibility fo seats ,">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770716569187" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
         <entry key="check what is wrong here , I am getting this error&#10;&#10;java: java.lang.ExceptionInInitializerError&#10;com.sun.tools.javac.code.TypeTag :: UNKNOWN">
           <value>
             <GhostTextMetaData>
@@ -39,6 +111,42 @@
             </GhostTextMetaData>
           </value>
         </entry>
+        <entry key="git add &#10; src/main/java/BookMyShow/Entity/Address.java&#10;        src/main/java/BookMyShow/Entity/Booking.java&#10;        src/main/java/BookMyShow/Entity/Cinema.java&#10;        src/main/java/BookMyShow/Entity/Payment.java&#10;        src/main/java/BookMyShow/Entity/PaymentPattern.java&#10;        src/main/java/BookMyShow/Entity/Screen.java&#10;        src/main/java/BookMyShow/Entity/Seat.java&#10;        src/main/java/BookMyShow/Entity/Show.java&#10;        src/main/java/BookMyShow/Entity/UPIPayment.java&#10;        src/main/java/BookMyShow/Entity/User.java&#10;        src/main/java/BookMyShow/Enums/&#10;        src/main/java/BookMyShow/Main.java">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770663698208" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="i am just thinking we can use same Seat entity , since i have attached thst with Screen ,and show is doirectul connected to &#10;Screen with specific time &#10;so in the beginning eat is available tfor that show (as per the time for tthat screen) and so on">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770663320417" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="it looks good">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770716780314" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
         <entry key="java: java.lang.ExceptionInInitializerError&#10;com.sun.tools.javac.code.TypeTag :: UNKNOWN">
           <value>
             <GhostTextMetaData>
@@ -46,6 +154,18 @@
               <option name="timestamps">
                 <list>
                   <option value="1768154222958" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="now check the logic again">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1770725608670" />
                 </list>
               </option>
             </GhostTextMetaData>
